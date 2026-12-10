@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$version    = '0.22.7.1'
+$version    = '0.23.1.1'
 
 $url64      = "https://github.com/imputnet/helium-windows/releases/download/$version/Helium_$($version)_x64-installer.exe"
 
@@ -19,7 +19,7 @@ $packageArgs = @{
   checksum      = ''
   checksumType  = 'sha256'
 
-  checksum64    = 'c82488ded40be91b66672d72882085586253a2485da1d02abb08ee7bda556cec'
+  checksum64    = 'e681e3ebad098f46e2bdaed4bad57ecdfcb39ee3afbbb7f85ebba27cb3f98f2e'
   checksumType64= 'sha256'
 
   # NSIS installer flags:
